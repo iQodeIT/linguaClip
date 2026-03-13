@@ -1,0 +1,8 @@
+Starting project at /app
+Starting Metro Bundler
+
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Web ./index.tsx ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 3334ms index.tsx (1111 modules)
+ LOG  [web] Logs will appear in the browser console
